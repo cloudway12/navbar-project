@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTOFOLIO</title>
+</head>
+<body>
+    <div class="container">
+        <nav class="isi">
+            <div class="merek">
+                <div class="namaawal">AMBA</div>
+                <div class="namaakhir">TUKAM</div>
+            </div>
+
+                <ul class="navigation">
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#keahlian">KEAHLIAN</a></li>
+                    <li><a href="#gallery">GALLERY</a></li>
+                </ul>
+        </nav>
+    </div>
+
+    <section id="home" class="home">HOME</section>
+    <section id="keahlian" class="keahlian">KEAHLIAN</section>
+    <section id="gallery" class="gallery">GALLERY</section>
+
+    <style>
+
+        :root{
+          scroll-behavior: smooth;
+        }
+         
+        html,body{
+            margin: 0%;
+            padding: 0%;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .container{
+            display: flex;
+            background-color: aquamarine;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .isi{
+            display: flex;
+            width: 100%;
+            height: 100px;
+            background-color: black;
+            justify-content: space-between;
+            font-size: 20px;
+        }
+
+        .namaawal{
+            color: aliceblue;
+            font-weight: bold;
+        }
+
+        .namaakhir{
+            color:red;
+            font-weight: bold;
+        }
+
+
+        .merek{
+            display: flex;
+            flex-direction: row;
+            font-size: 20px;
+            padding: 40ps;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .ul{
+            color: azure;
+            padding-right: 18px;
+        }
+
+        .navigation{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 18px;
+            position: sticky;
+            top: 0;
+        }
+
+        .navigation > li {
+          list-style-type: none;
+          padding: 15px;
+          font-size: 20px;
+          font-weight: bold;
+        }
+
+        .navigation > li:hover{
+            color: brown;
+            transition: all 5s ease-in-out;
+        }
+
+        .navigation > li > a{
+            text-decoration: none;
+           color: white; 
+        }
+
+        .section{
+            scroll-margin-top: var(navigation)  ;
+        }
+
+        .home{
+            display: flex;
+            width: 100%;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            background-color: yellow;
+        }
+
+        .keahlian{
+             display: flex;
+            width: 100%;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            background-color: pink;
+        }
+
+        .gallery{
+             display: flex;
+            width: 100%;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            background-color: blueviolet;
+        }
+    </style>
+</body>
+</html>
